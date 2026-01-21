@@ -65,7 +65,7 @@ static int lomuto_partition(int *array, size_t size, int low, int high)
 		}
 	}
 
-	if (i + 1 != high)
+	if (i + 1 != high && array[i + 1] != array[high])
 	{
 		tmp = array[i + 1];
 		array[i + 1] = array[high];
